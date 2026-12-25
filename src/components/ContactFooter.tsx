@@ -36,8 +36,8 @@ export function ContactFooter() {
                 Establish Connection
               </h2>
               <p className="text-[15px] leading-relaxed text-[#94A3B8]">
-                Open to SOC Analyst L1/L2 roles, blue team internships, and detection
-                engineering collaborations. Reach out directly through any endpoint below.
+                Open to SOC L1 Analyst roles, blue team internships, and alert triage
+                opportunities. Reach out directly through any endpoint below.
               </p>
               <div className="flex flex-wrap items-center gap-3 pt-2">
                 <a

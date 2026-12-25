@@ -12,6 +12,7 @@ export interface ProfileConfig {
   githubUrl: string;
   tryHackMeUrl: string;
   hackTheBoxUrl: string;
+  defaultAvatarUrl: string | null;
 }
 
 export interface SkillGroup {
@@ -69,18 +70,18 @@ export interface Certification {
 export const PROFILE: ProfileConfig = {
   name: 'Faisal Hassan Dar',
   handle: 'faisal@soc',
-  roleLine: 'Faisal Hassan Dar — SOC Analyst | Blue Team Defender | Threat Hunter',
+  roleLine: 'Faisal Hassan Dar — SOC L1 Analyst | Blue Team Defender | Alert Triage',
   summary:
-    'Defensive security analyst focused on real-time alert triage, log correlation across Windows and Linux endpoints, phishing investigation, and turning adversary TTPs into repeatable detection rules.',
-  statusLabel: 'STATUS: AVAILABLE FOR SOC L1/L2 ROLES',
+    'Tier-1 defensive security analyst focused on real-time SIEM alert monitoring, initial triage and false-positive filtering, phishing investigation, IOC enrichment, and writing clear escalation tickets.',
+  statusLabel: 'STATUS: AVAILABLE FOR SOC L1 ROLES',
   typingRoles: [
     'SIEM Monitoring',
-    'Incident Response',
+    'Alert Triage',
     'Log Analysis',
-    'Threat Intelligence',
+    'Phishing Investigation',
   ],
   email: 'flust786@gmail.com',
-  // TODO: Replace /public/resume.pdf with your final SOC Analyst resume PDF
+  // TODO: Replace /public/resume.pdf with your final SOC L1 Analyst resume PDF
   resumePath: './resume.pdf',
   resumeFilename: 'Faisal_Hassan_SOC_Resume.pdf',
   linkedinUrl: 'https://www.linkedin.com/in/faisal-hassan-501910176',
@@ -89,12 +90,14 @@ export const PROFILE: ProfileConfig = {
   tryHackMeUrl: 'https://tryhackme.com/p/YOUR_TRYHACKME_USERNAME',
   // TODO: Replace with your real HackTheBox public profile URL
   hackTheBoxUrl: 'https://app.hackthebox.com/profile/YOUR_HTB_ID',
+  // TODO: To display a permanent photo for all visitors, save your image in /public/profile.jpg and set './profile.jpg'
+  defaultAvatarUrl: null,
 };
 
 export const HERO_HIGHLIGHTS = [
   {
     label: 'Primary Focus',
-    value: 'SOC L1 / L2 Operations',
+    value: 'SOC L1 Alert Triage',
   },
   {
     label: 'Core Stack',

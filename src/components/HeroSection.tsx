@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Download, FolderGit2, Linkedin, ShieldCheck } from 'lucide-react';
 import { HERO_HIGHLIGHTS, PROFILE } from '../data/portfolioData';
+import { AvatarUpload } from './AvatarUpload';
 
 const HERO_IMAGE_SRC = '/src/assets/images/soc_analyst_hero_console_1798203767221.jpg';
 
@@ -86,32 +87,39 @@ export function HeroSection() {
                   <span>{PROFILE.statusLabel}</span>
                 </div>
 
-                {/* whoami simulated command */}
-                <div className="space-y-2 font-mono text-sm">
-                  <p className="text-[#94A3B8]">
-                    <span className="text-[#00FF66]">{PROFILE.handle}:~$</span>{' '}
-                    <span className="text-[#E2E8F0]">whoami</span>
-                  </p>
-                  <p className="text-sm leading-relaxed text-[#00E5FF]">
-                    {PROFILE.roleLine}
-                  </p>
-                </div>
+                {/* Identity block with profile photo upload */}
+                <div className="flex flex-col-reverse gap-5 sm:flex-row sm:items-start sm:justify-between">
+                  <div className="min-w-0 flex-1 space-y-5">
+                    {/* whoami simulated command */}
+                    <div className="space-y-2 font-mono text-sm">
+                      <p className="text-[#94A3B8]">
+                        <span className="text-[#00FF66]">{PROFILE.handle}:~$</span>{' '}
+                        <span className="text-[#E2E8F0]">whoami</span>
+                      </p>
+                      <p className="text-sm leading-relaxed text-[#00E5FF]">
+                        {PROFILE.roleLine}
+                      </p>
+                    </div>
 
-                {/* Primary Display Headline */}
-                <div className="space-y-3">
-                  <h1 className="text-[clamp(2rem,3.6vw,3rem)] font-bold leading-[1.15] tracking-tight text-[#E2E8F0] [text-wrap:balance]">
-                    {PROFILE.name}
-                  </h1>
-                  <div className="flex flex-wrap items-center gap-2 font-mono text-base sm:text-lg">
-                    <span className="text-[#94A3B8]">$ focus --active</span>
-                    <span className="text-[#00FF66] font-semibold">
-                      {displayText}
-                      <span
-                        aria-hidden="true"
-                        className="ml-0.5 inline-block h-[1.1em] w-[0.55em] translate-y-[2px] bg-[#00FF66] animate-cursor-blink"
-                      />
-                    </span>
+                    {/* Primary Display Headline */}
+                    <div className="space-y-3">
+                      <h1 className="text-[clamp(2rem,3.4vw,2.75rem)] font-bold leading-[1.15] tracking-tight text-[#E2E8F0] [text-wrap:balance]">
+                        {PROFILE.name}
+                      </h1>
+                      <div className="flex flex-wrap items-center gap-2 font-mono text-base sm:text-lg">
+                        <span className="text-[#94A3B8]">$ focus --active</span>
+                        <span className="text-[#00FF66] font-semibold">
+                          {displayText}
+                          <span
+                            aria-hidden="true"
+                            className="ml-0.5 inline-block h-[1.1em] w-[0.55em] translate-y-[2px] bg-[#00FF66] animate-cursor-blink"
+                          />
+                        </span>
+                      </div>
+                    </div>
                   </div>
+
+                  <AvatarUpload />
                 </div>
 
                 <p className="max-w-2xl text-[15px] leading-relaxed text-[#94A3B8]">

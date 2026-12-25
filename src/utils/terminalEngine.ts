@@ -243,7 +243,7 @@ export function executeTerminalCommand(rawInput: string): TerminalExecutionResul
         {
           id: nextId(),
           kind: 'output',
-          text: 'Candidate Faisal Hassan Dar is available for SOC L1/L2 Analyst roles.',
+          text: 'Candidate Faisal Hassan Dar is available for SOC L1 Analyst roles.',
         },
         {
           id: nextId(),
